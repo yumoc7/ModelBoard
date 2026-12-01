@@ -5,6 +5,7 @@ requires-python = ">=3.15"
 dependencies = [
     "pydantic>=2.14.4",
     "scrapy>=2.20.0",
+    "scrapy-playwright>=0.0.48",
 ]
 
 [dependency-groups]

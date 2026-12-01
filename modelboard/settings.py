@@ -61,7 +61,9 @@ DOWNLOAD_DELAY = 1
 ITEM_PIPELINES = {
     "modelboard.pipelines.SQLitePipeline": 300,
 }
-
+DOWNLOAD_HANDLERS = {
+    "https": "scrapy_playwright.handler.ScrapyPlaywrightDownloadHandler",
+}
 # Enable and configure the AutoThrottle extension (disabled by default)
 # See https://docs.scrapy.org/en/latest/topics/autothrottle.html
 #AUTOTHROTTLE_ENABLED = True
