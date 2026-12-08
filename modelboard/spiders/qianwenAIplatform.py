@@ -7,8 +7,8 @@ from decimal import Decimal
 from ..items import ModelPriceItem
 
 
-class QianwenPricingSpider(BasePricingSpider):
-    name='qianwen'
+class QianwenAIPlatformPricingSpider(BasePricingSpider):
+    name='qianwenaiplatform'
     start_urls=['https://platform.qianwenai.com/pricing/api']
     async def start(self):
         for url in self.start_urls:
@@ -18,11 +18,10 @@ class QianwenPricingSpider(BasePricingSpider):
                     'playwright':True,
                     'playwright_page_goto_kwargs':{'wait_until':'domcontentloaded'},
                     'playwright_page_methods':[PageMethod('wait_for_selector','//table[../preceding-sibling::h3[1]/text()="千问模型" or ../preceding-sibling::h3[1]/text()="第三方模型"]')],
-                    'fetched_at':datetime.now(timezone(timedelta(hours=8)))
                 }
             )
     def parse(self,response:Response):
-        fetched_at=response.meta['fetched_at']
+        fetched_at=datetime.now(timezone(timedelta(hours=8)))
         source_url=response.url
         tables=response.xpath('//table[../preceding-sibling::h3[1]/text()="千问模型" or ../preceding-sibling::h3[1]/text()="三方模型"]')
         for table in tables:
@@ -87,7 +86,7 @@ class QianwenPricingSpider(BasePricingSpider):
                         price=temp
                         original_amount=self.parse_price(price)
                     item=ModelPriceItem(
-                        provider_slug='qianwen',
+                        provider_slug='qianwenaiplatform',
                         model_slug=model_slug,
                         price_type=price_type,
                         condition=condition,

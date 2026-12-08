@@ -10,10 +10,9 @@ class DeepseekPricingSpider(BasePricingSpider):
         yield Request(
             url='https://api-docs.deepseek.com/zh-cn/quick_start/pricing/',
             callback=self.parse,
-            meta={'fetched_at':datetime.now(timezone(timedelta(hours=8)))},
         )
     def parse(self,response:Response):
-        fetched_at=response.meta['fetched_at']
+        fetched_at=datetime.now(timezone(timedelta(hours=8)))
         source_url=response.url      
         trs=response.xpath('//table[@style="text-align:center"]/tr')
         models=trs[0].xpath('td[position()>1]/text()').getall()

@@ -18,11 +18,10 @@ class KimiPricingSpider(BasePricingSpider):
                     'playwright':True,
                     'playwright_page_goto_kwargs':{'wait_until':'domcontentloaded'},
                     'playwright_page_methods':[PageMethod('wait_for_selector','table',state='attached',timeout=30000)],
-                    'fetched_at':datetime.now(timezone(timedelta(hours=8))),
                 },
             )           
     def parse(self,response:Response):
-        fetched_at=response.meta['fetched_at']
+        fetched_at=datetime.now(timezone(timedelta(hours=8)))
         source_url=response.url
         condition='batch' if '/pricing/batch' in source_url else 'default'
         tables=response.xpath('//table')
