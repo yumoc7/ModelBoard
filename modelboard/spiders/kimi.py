@@ -18,12 +18,12 @@ class KimiPricingSpider(BasePricingSpider):
                     'playwright':True,
                     'playwright_page_goto_kwargs':{'wait_until':'domcontentloaded'},
                     'playwright_page_methods':[PageMethod('wait_for_selector','table',state='attached',timeout=30000)],
+                    'fetched_at':datetime.now(timezone(timedelta(hours=8))),
                 },
             )           
     def parse(self,response:Response):
-        fetched_at=datetime.now(timezone(timedelta(hours=8)))
+        fetched_at=response.meta['fetched_at']
         source_url=response.url
-        item_dict_list=[]
         condition='batch' if '/pricing/batch' in source_url else 'default'
         tables=response.xpath('//table')
         for table in tables:
@@ -46,22 +46,22 @@ class KimiPricingSpider(BasePricingSpider):
                     else:
                         raise ValueError('undected column')
                     original_amount=self.parse_price(price)
-                    item_dict_list.append({
-                                        'provider_slug':'kimi',
-                                        'model_slug':model_slug,
-                                        'price_type':price_type,
-                                        'condition':condition,
-                                        #tier_min
-                                        #tier_max
-                                        'amount':original_amount,
-                                        'currency':'CNY',
-                                        'unit':'Mtokens',
-                                        'original_amount':original_amount,
-                                        'original_currency':'CNY',
-                                        'original_unit':'Mtokens',
-                                        'source_url':source_url,
-                                        'fetched_at':fetched_at,
-                    })
-        for item in item_dict_list:
-            item=ModelPriceItem(**item)
-            yield item
+                    item=ModelPriceItem(
+                        provider_slug='kimi',
+                        model_slug=model_slug,
+                        price_type=price_type,
+                        condition=condition,
+                        #tier_min
+                        #tier_max
+                        amount=original_amount,
+                        currency='CNY',
+                        unit='Mtokens',
+                        original_amount=original_amount,
+                        original_currency='CNY',
+                        original_unit='Mtokens',
+                        source_url=source_url,
+                        fetched_at=fetched_at,
+                    )
+                    yield item
+
+            

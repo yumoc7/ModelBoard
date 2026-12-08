@@ -7,9 +7,13 @@ from ..items import ModelPriceItem
 class DeepseekPricingSpider(BasePricingSpider):
     name='deepseek'
     async def start(self):
-        yield Request(url='https://api-docs.deepseek.com/zh-cn/quick_start/pricing/',callback=self.parse)
+        yield Request(
+            url='https://api-docs.deepseek.com/zh-cn/quick_start/pricing/',
+            callback=self.parse,
+            meta={'fetched_at':datetime.now(timezone(timedelta(hours=8)))},
+        )
     def parse(self,response:Response):
-        fetched_at=datetime.now(timezone(timedelta(hours=8)))
+        fetched_at=response.meta['fetched_at']
         source_url=response.url      
         trs=response.xpath('//table[@style="text-align:center"]/tr')
         models=trs[0].xpath('td[position()>1]/text()').getall()
@@ -47,27 +51,24 @@ class DeepseekPricingSpider(BasePricingSpider):
                 condition='default'
             else:
                 raise ValueError(f'未知计费条件：{tr[1]}')
-            for price,model in zip(tr[-2:],models):
+            for price,model_slug in zip(tr[-2:],models):
                 original_amount=self.parse_price(price)
-                item_dict_list.append({
-                            'provider_slug':'deepseek',
-                            'model_slug':model,
-                            'price_type':price_type,
-                            'condition':condition,
-                            #tier_min
-                            #tier_max
-                            'amount':original_amount,
-                            'currency':'CNY',
-                            'unit':'Mtokens',
-                            'original_amount':original_amount,
-                            'original_currency':'CNY',
-                            'original_unit':'Mtokens',
-                            'source_url':source_url,
-                            'fetched_at':fetched_at,
-                })    
-        for item in item_dict_list:
-            item=ModelPriceItem(**item)
-            yield item
-
+                item=ModelPriceItem(
+                    provider_slug='deepseek',
+                    model_slug=model_slug,
+                    price_type=price_type,
+                    condition=condition,
+                    #tier_min
+                    #tier_max
+                    amount=original_amount,
+                    currency='CNY',
+                    unit='Mtokens',
+                    original_amount=original_amount,
+                    original_currency='CNY',
+                    original_unit='Mtokens',
+                    source_url=source_url,
+                    fetched_at=fetched_at,
+                )
+                yield item
 
             

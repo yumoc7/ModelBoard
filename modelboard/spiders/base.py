@@ -2,7 +2,6 @@ import re
 from scrapy import Spider
 from decimal import Decimal
 from datetime import timedelta
-from ..items import ModelPriceItem 
 
 class BasePricingSpider(Spider):
     def __init__(self, name = None, **kwargs):
