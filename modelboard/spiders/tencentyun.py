@@ -33,7 +33,7 @@ class TencentyunPricingSpider(BasePricingSpider):
             tier_min=Decimal('0')
             tier_max='Infinity'
             if tier==None:
-                raise TypeError('condition not found')
+                raise TypeError('tier not found')
             elif tier=='-' or tier=='\ufeff':
                 pass
             elif tier=='输入长度（0, 512k]':
@@ -57,7 +57,7 @@ class TencentyunPricingSpider(BasePricingSpider):
             for price,price_type in zip(prices,price_types):
                 if price is None:
                     raise TypeError('price not found')
-                elif price=='-':
+                elif price.strip() in ('', '-', '\ufeff'):
                     continue
                 else:
                     original_amount=self.parse_price(price)

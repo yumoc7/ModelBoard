@@ -1,6 +1,6 @@
 from scrapy.crawler import CrawlerProcess
 from scrapy.utils.project import get_project_settings
-from modelboard.charts import make_scatter_chart,make_input_barh_chart_topn,make_output_barh_chart_topn
+from modelboard.charts import make_scatter_chart,make_input_barh_chart,make_output_barh_chart,make_cache_ratio_barh_chart
 from modelboard.export import export_csv
 
 SPIDERS_NAMES=('tencentyun','qianwenaiplatform','kimi','deepseek')
@@ -13,10 +13,13 @@ def crawl_all():
     process.start()
 
 if __name__=='__main__':
-    # crawl_all()
-    # export_csv()
-    # make_scatter_chart()
-    # make_input_barh_chart_topn()
-    # make_input_barh_chart_topn(20)
-    # make_output_barh_chart_topn()
+    crawl_all()
+    export_csv()
+    make_scatter_chart()
+    make_input_barh_chart()
+    make_input_barh_chart(20)
+    make_output_barh_chart()
+    make_output_barh_chart(20)
+    make_cache_ratio_barh_chart()
+    make_cache_ratio_barh_chart(20)
     pass
