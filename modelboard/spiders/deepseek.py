@@ -49,12 +49,13 @@ class DeepseekPricingSpider(BasePricingSpider):
                 raise ValueError(f'未知计费条件：{tr[1]}')
             for price,model in zip(tr[-2:],models):
                 original_amount=self.parse_price(price)
-                item_dict_list.append(
-                    {
+                item_dict_list.append({
                             'provider_slug':'deepseek',
                             'model_slug':model,
                             'price_type':price_type,
                             'condition':condition,
+                            #tier_min
+                            #tier_max
                             'amount':original_amount,
                             'currency':'CNY',
                             'unit':'Mtokens',
@@ -63,8 +64,7 @@ class DeepseekPricingSpider(BasePricingSpider):
                             'original_unit':'Mtokens',
                             'source_url':source_url,
                             'fetched_at':fetched_at,
-                    }
-                )    
+                })    
         for item in item_dict_list:
             item=ModelPriceItem(**item)
             yield item

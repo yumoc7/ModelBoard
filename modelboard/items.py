@@ -12,7 +12,7 @@ class ModelPriceItem(BaseModel):
     model_slug:str
     #价格类型
     price_type:Literal['output','input_miss','input_cache_read']|InputCacheWrite
-    condition:Literal['default','batch','offpeak']='default'
+    condition:Literal['default','batch','offpeak']
     tier_min:Decimal=Decimal('0') #区间的下限默认是0
     tier_max:Decimal=Decimal('Infinity') #区间的上限默认不存在
     #当前价格数据

@@ -61,9 +61,7 @@ DOWNLOAD_DELAY = 1
 ITEM_PIPELINES = {
     "modelboard.pipelines.SQLitePipeline": 300,
 }
-DOWNLOAD_HANDLERS = {
-    "https": "scrapy_playwright.handler.ScrapyPlaywrightDownloadHandler",
-}
+
 # Enable and configure the AutoThrottle extension (disabled by default)
 # See https://docs.scrapy.org/en/latest/topics/autothrottle.html
 #AUTOTHROTTLE_ENABLED = True
@@ -89,3 +87,9 @@ DOWNLOAD_HANDLERS = {
 DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS = True
 FEED_EXPORT_ENCODING = "utf-8"
 FEED_MODE = "create"
+
+
+DOWNLOAD_HANDLERS = {
+    "https": "scrapy_playwright.handler.ScrapyPlaywrightDownloadHandler",
+}
+PLAYWRIGHT_ABORT_REQUEST = "modelboard.utils.abort_request"
