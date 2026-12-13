@@ -17,7 +17,7 @@ class QianwenAIPlatformPricingSpider(BasePricingSpider):
                 meta={
                     'playwright':True,
                     'playwright_page_goto_kwargs':{'wait_until':'domcontentloaded'},
-                    'playwright_page_methods':[PageMethod('wait_for_selector','//table[../preceding-sibling::h3[1]/text()="千问模型" or ../preceding-sibling::h3[1]/text()="第三方模型"]')],
+                    'playwright_page_methods':[PageMethod('wait_for_selector','//table[../preceding-sibling::h3[1]/text()="千问模型" or ../preceding-sibling::h3[1]/text()="三方模型"]')],
                 }
             )
     def parse(self,response:Response):
