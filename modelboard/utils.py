@@ -1,4 +1,3 @@
-
 from playwright.async_api import Request
 
 ABORT_RESOURCE_TYPE= frozenset({'image','media','font'})
