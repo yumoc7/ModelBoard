@@ -34,6 +34,7 @@ class SQLiteWriterPipeline:
     def process_item(self,item):
         adapter=ItemAdapter(item)
         self.writer.commit((
+            adapter['snapshot_date'],
             adapter['provider_slug'],
             adapter['model_slug'],
             self.parse_price_type(adapter['price_type']),
@@ -47,7 +48,7 @@ class SQLiteWriterPipeline:
             adapter['original_currency'],
             adapter['original_unit'],
             adapter['source_url'],
-            adapter['fetched_at'].isoformat()
+            adapter['fetched_at'].isoformat(),
         ))
         return item
     

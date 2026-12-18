@@ -1,261 +1,267 @@
-﻿provider_slug,model_slug,price_type,condition,tier_min,tier_max,amount,currency,unit,source_url,fetched_at
-deepseek,deepseek-flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-flash,output,default,0,Infinity,8,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,input_cache_read,default,0,Infinity,0.30,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,input_miss,default,0,Infinity,9.0,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,output,default,0,Infinity,27.0,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-deepseek,deepseek-v4-pro,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-13T10:33:26.884437+08:00
-kimi,kimi-k2.6,input_cache_read,batch,0,Infinity,0.66,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.6,input_miss,batch,0,Infinity,3.90,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.6,output,batch,0,Infinity,16.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.6,input_cache_read,default,0,Infinity,1.10,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.6,input_miss,default,0,Infinity,6.50,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.6,output,default,0,Infinity,27.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code,input_cache_read,batch,0,Infinity,0.78,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.7-code,input_miss,batch,0,Infinity,3.90,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.7-code,output,batch,0,Infinity,16.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k2.7-code,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code,input_miss,default,0,Infinity,6.50,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code,output,default,0,Infinity,27.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code-highspeed,input_cache_read,default,0,Infinity,2.60,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code-highspeed,input_miss,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k2.7-code-highspeed,output,default,0,Infinity,54.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3,input_cache_read,batch,0,Infinity,1.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3,input_cache_write:0h5m0s,batch,0,Infinity,12.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3,input_cache_write:1h0m0s,batch,0,Infinity,24.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3,input_miss,batch,0,Infinity,12.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3,output,batch,0,Infinity,60.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3,input_cache_read,default,0,Infinity,2.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3,input_cache_write:0h5m0s,default,0,Infinity,20.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3,input_cache_write:1h0m0s,default,0,Infinity,40.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3,input_miss,default,0,Infinity,20.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3,output,default,0,Infinity,100.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro,input_cache_read,batch,0,Infinity,0.78,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3.1-pro,input_cache_write:0h5m0s,batch,0,Infinity,7.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3.1-pro,input_cache_write:1h0m0s,batch,0,Infinity,15.60,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3.1-pro,input_miss,batch,0,Infinity,7.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3.1-pro,output,batch,0,Infinity,40.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-13T10:33:31.096383+08:00
-kimi,kimi-k3.1-pro,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro,input_cache_write:0h5m0s,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro,input_cache_write:1h0m0s,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro,input_miss,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro,output,default,0,Infinity,68.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro-highspeed,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro-highspeed,input_cache_write:0h5m0s,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro-highspeed,input_cache_write:1h0m0s,default,0,Infinity,52.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro-highspeed,input_miss,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-kimi,kimi-k3.1-pro-highspeed,output,default,0,Infinity,136.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-13T10:33:29.555682+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-Flash,input_cache_read,default,0,Infinity,0.23,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-Flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-Flash,output,default,0,Infinity,2.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,input_cache_read,default,0,Infinity,0.57,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,output,default,0,Infinity,7,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.4,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.4,input_miss,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,ZHIPU/GLM-5.4,output,default,0,Infinity,28,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,input_cache_read,default,0,Infinity,0.9,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,input_miss,default,0,Infinity,9,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,output,default,0,Infinity,27,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,input_cache_read,offpeak,0,Infinity,0.45,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4-pro-0813,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,output,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,output,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,deepseek-v4.1-flash-1017,output,offpeak,0,Infinity,4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro,input_miss,default,0,Infinity,13,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro,output,default,0,Infinity,68,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro-prime,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro-prime,input_miss,default,0,Infinity,26,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,kimi-k3.1-pro-prime,output,default,0,Infinity,136,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_cache_read,default,0,32000,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_cache_read,default,256000,1000000,0.24,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_cache_read,default,32000,256000,0.12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_miss,default,0,32000,0.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_miss,default,256000,1000000,1.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,input_miss,default,32000,256000,0.6,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,output,default,0,32000,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,output,default,256000,1000000,4.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-flash,output,default,32000,256000,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-max,input_cache_read,default,0,Infinity,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-max,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-max,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,input_cache_read,default,0,256000,0.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,input_cache_read,default,256000,1000000,1.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,input_miss,default,0,256000,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,input_miss,default,256000,1000000,6,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,output,default,0,256000,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.7-plus,output,default,256000,1000000,24,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-2.4t-a95b,input_cache_read,default,0,Infinity,1.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-2.4t-a95b,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-2.4t-a95b,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-flash,input_cache_read,default,0,Infinity,0.1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-flash,output,default,0,Infinity,2.7,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-max,input_cache_read,default,0,Infinity,1.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-max,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen3.8-max,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-35b-a3b,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-35b-a3b,input_miss,default,0,Infinity,0.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-35b-a3b,output,default,0,Infinity,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-max,input_cache_read,default,0,Infinity,0.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-max,input_miss,default,0,Infinity,10,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-qianwenaiplatform,qwen4-max,output,default,0,Infinity,30,CNY,Mtokens,https://platform.qianwenai.com/pricing/api,2026-12-13T10:33:29.072577+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,input_cache_read,default,0,Infinity,0.032,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,input_miss,default,0,Infinity,1.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,output,default,0,Infinity,6.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,input_cache_read,offpeak,0,Infinity,0.016,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,input_miss,offpeak,0,Infinity,0.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek V4.1 Flash 经济版,output,offpeak,0,Infinity,3.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro,input_cache_read,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro,input_miss,default,0,Infinity,12,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro,output,default,0,Infinity,24,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,input_miss,default,0,Infinity,9,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_miss,default,0,Infinity,9,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,DeepSeek-V4.1-Flash-1017 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.2,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.2,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.2,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-Flash,input_cache_read,default,0,Infinity,0.23,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-Flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-Flash,output,default,0,Infinity,2.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-FlashX,input_cache_read,default,0,Infinity,0.57,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-FlashX,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.3-FlashX,output,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.4,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.4,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,GLM-5.4,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Lite,input_miss,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Lite,output,default,0,Infinity,1.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Plus,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Plus,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Pro,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-MT3-Pro,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-Role,input_miss,default,0,Infinity,2.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-Role,output,default,0,Infinity,9.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-Role-Latest,input_miss,default,0,Infinity,2.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy-Role-Latest,output,default,0,Infinity,9.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy3,input_cache_read,default,0,Infinity,0.25,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy3,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy3,output,default,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4,input_miss,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4,output,default,0,Infinity,18,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 flash,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 flash,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 flash,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 preview,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 preview,input_miss,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Hy4 preview,output,default,0,Infinity,18,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code HighSpeed,input_cache_read,default,0,Infinity,2.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code HighSpeed,input_miss,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.7 Code HighSpeed,output,default,0,Infinity,54,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.8 Preview,input_cache_read,default,0,Infinity,1.7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.8 Preview,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K2.8 Preview,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3,input_cache_write:0h5m0s,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3,input_cache_write:1h0m0s,default,0,Infinity,40,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3,input_miss,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3,output,default,0,Infinity,100,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro,input_cache_write:0h5m0s,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro,input_cache_write:1h0m0s,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro,input_miss,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro,output,default,0,Infinity,68,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_write:0h5m0s,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_write:1h0m0s,default,0,Infinity,52,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro HighSpeed,input_miss,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi K3.1 Pro HighSpeed,output,default,0,Infinity,136,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi-K2.6,input_cache_read,default,0,Infinity,1.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi-K2.6,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Kimi-K2.6,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.5-Pro,input_cache_read,default,0,Infinity,0.025,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.5-Pro,input_miss,default,0,Infinity,3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.5-Pro,output,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Flash,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Flash,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Flash,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Pro,input_cache_read,default,0,Infinity,0.025,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Pro,input_miss,default,0,Infinity,3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiMo-V2.6-Pro,output,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,input_cache_read,default,0,512000,0.42,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,input_cache_read,default,512000,Infinity,0.84,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,input_miss,default,0,512000,2.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,input_miss,default,512000,Infinity,4.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,output,default,0,512000,8.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3,output,default,512000,Infinity,16.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3.1-Flash,input_cache_read,default,0,Infinity,0.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3.1-Flash,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M3.1-Flash,output,default,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M4,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M4,input_miss,default,0,Infinity,5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,MiniMax-M4,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5,input_cache_read,default,0,Infinity,0.7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5,input_miss,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5 Preview,input_cache_read,default,0,Infinity,0.35,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5 Preview,input_miss,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
-tencentyun,Step 5 Preview,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-13T10:33:27.478332+08:00
+﻿snapshot_date,provider_slug,model_slug,price_type,condition,tier_min,tier_max,amount,currency,unit,source_url,fetched_at
+2026-12-18,deepseek,deepseek-flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-flash,output,default,0,Infinity,8,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,input_cache_read,default,0,Infinity,0.30,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,input_miss,default,0,Infinity,9.0,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,output,default,0,Infinity,27.0,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,deepseek,deepseek-v4-pro,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/,2026-12-18T23:09:52.935825+08:00
+2026-12-18,kimi,kimi-k2.6,input_cache_read,batch,0,Infinity,0.66,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.6,input_miss,batch,0,Infinity,3.90,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.6,output,batch,0,Infinity,16.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.6,input_cache_read,default,0,Infinity,1.10,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.6,input_miss,default,0,Infinity,6.50,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.6,output,default,0,Infinity,27.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code,input_cache_read,batch,0,Infinity,0.78,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.7-code,input_miss,batch,0,Infinity,3.90,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.7-code,output,batch,0,Infinity,16.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k2.7-code,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code,input_miss,default,0,Infinity,6.50,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code,output,default,0,Infinity,27.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code-highspeed,input_cache_read,default,0,Infinity,2.60,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code-highspeed,input_miss,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k2.7-code-highspeed,output,default,0,Infinity,54.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3,input_cache_read,batch,0,Infinity,1.20,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3,input_cache_write:0h5m0s,batch,0,Infinity,12.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3,input_cache_write:1h0m0s,batch,0,Infinity,24.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3,input_miss,batch,0,Infinity,12.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3,output,batch,0,Infinity,60.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3,input_cache_read,default,0,Infinity,2.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3,input_cache_write:0h5m0s,default,0,Infinity,20.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3,input_cache_write:1h0m0s,default,0,Infinity,40.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3,input_miss,default,0,Infinity,20.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3,output,default,0,Infinity,100.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_read,batch,0,Infinity,0.78,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_write:0h5m0s,batch,0,Infinity,7.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_write:1h0m0s,batch,0,Infinity,15.60,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_miss,batch,0,Infinity,7.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3.1-pro,output,batch,0,Infinity,40.80,CNY,Mtokens,https://platform.kimi.com/docs/pricing/batch,2026-12-18T23:11:17.232859+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_write:0h5m0s,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_cache_write:1h0m0s,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro,input_miss,default,0,Infinity,13.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro,output,default,0,Infinity,68.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro-highspeed,input_cache_read,default,0,Infinity,1.30,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro-highspeed,input_cache_write:0h5m0s,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro-highspeed,input_cache_write:1h0m0s,default,0,Infinity,52.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro-highspeed,input_miss,default,0,Infinity,26.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,kimi,kimi-k3.1-pro-highspeed,output,default,0,Infinity,136.00,CNY,Mtokens,https://platform.kimi.com/docs/pricing/chat,2026-12-18T23:10:38.426538+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-Flash,input_cache_read,default,0,Infinity,0.23,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-Flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-Flash,output,default,0,Infinity,2.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,input_cache_read,default,0,Infinity,0.57,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.3-FlashX,output,default,0,Infinity,7,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.4,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.4,input_miss,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,ZHIPU/GLM-5.4,output,default,0,Infinity,28,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,input_cache_read,default,0,Infinity,0.9,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,input_miss,default,0,Infinity,9,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,output,default,0,Infinity,27,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,input_cache_read,offpeak,0,Infinity,0.45,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4-pro-0813,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,output,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,input_miss,default,0,Infinity,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,output,default,0,Infinity,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,deepseek-v4.1-flash-1214,output,offpeak,0,Infinity,4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro,input_miss,default,0,Infinity,13,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro,output,default,0,Infinity,68,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro-prime,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro-prime,input_miss,default,0,Infinity,26,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,kimi-k3.1-pro-prime,output,default,0,Infinity,136,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_cache_read,default,0,32000,0.04,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_cache_read,default,32000,256000,0.12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_cache_read,default,256000,1000000,0.24,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_miss,default,0,32000,0.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_miss,default,32000,256000,0.6,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,input_miss,default,256000,1000000,1.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,output,default,0,32000,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,output,default,32000,256000,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-flash,output,default,256000,1000000,4.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-max,input_cache_read,default,0,Infinity,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-max,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-max,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,input_cache_read,default,0,256000,0.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,input_cache_read,default,256000,1000000,1.2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,input_miss,default,0,256000,2,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,input_miss,default,256000,1000000,6,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,output,default,0,256000,8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.7-plus,output,default,256000,1000000,24,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-2.4t-a95b,input_cache_read,default,0,Infinity,1.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-2.4t-a95b,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-2.4t-a95b,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-flash,input_cache_read,default,0,Infinity,0.1,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-flash,output,default,0,Infinity,2.7,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-max,input_cache_read,default,0,Infinity,1.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-max,input_miss,default,0,Infinity,12,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen3.8-max,output,default,0,Infinity,36,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-35b-a3b,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-35b-a3b,input_miss,default,0,Infinity,0.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-35b-a3b,output,default,0,Infinity,2.4,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-max,input_cache_read,default,0,Infinity,0.5,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-max,input_miss,default,0,Infinity,10,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,qianwenaiplatform,qwen4-max,output,default,0,Infinity,30,CNY,Mtokens,https://platform.qianwenai.com/pricing/api?region=cn-beijing,2026-12-18T23:10:18.098573+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,input_cache_read,default,0,Infinity,0.032,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,input_miss,default,0,Infinity,1.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,output,default,0,Infinity,6.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,input_cache_read,offpeak,0,Infinity,0.016,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,input_miss,offpeak,0,Infinity,0.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek V4.1 Flash 经济版,output,offpeak,0,Infinity,3.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash 0731 正式版 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Flash-Vision-Exp 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro,input_cache_read,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro,input_miss,default,0,Infinity,12,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro,output,default,0,Infinity,24,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,input_miss,default,0,Infinity,9,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_miss,default,0,Infinity,9,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_cache_read,offpeak,0,Infinity,0.15,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,input_miss,offpeak,0,Infinity,4.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4-Pro 0813 正式版 原厂直供,output,offpeak,0,Infinity,13.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1017,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,input_cache_read,default,0,Infinity,0.04,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,output,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,input_cache_read,offpeak,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,input_miss,offpeak,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,DeepSeek-V4.1-Flash-1214 原厂直供,output,offpeak,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.2,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.2,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.2,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-Flash,input_cache_read,default,0,Infinity,0.23,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-Flash,input_miss,default,0,Infinity,0.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-Flash,output,default,0,Infinity,2.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-FlashX,input_cache_read,default,0,Infinity,0.57,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-FlashX,input_miss,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.3-FlashX,output,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.4,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.4,input_miss,default,0,Infinity,8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,GLM-5.4,output,default,0,Infinity,28,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Lite,input_miss,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Lite,output,default,0,Infinity,1.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Plus,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Plus,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Pro,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-MT3-Pro,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-Role,input_miss,default,0,Infinity,2.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-Role,output,default,0,Infinity,9.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-Role-Latest,input_miss,default,0,Infinity,2.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy-Role-Latest,output,default,0,Infinity,9.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy3,input_cache_read,default,0,Infinity,0.25,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy3,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy3,output,default,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4,input_miss,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4,output,default,0,Infinity,18,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 flash,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 flash,input_miss,default,0,Infinity,0.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 flash,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 preview,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 preview,input_miss,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Hy4 preview,output,default,0,Infinity,18,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code HighSpeed,input_cache_read,default,0,Infinity,2.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code HighSpeed,input_miss,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.7 Code HighSpeed,output,default,0,Infinity,54,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.8 Preview,input_cache_read,default,0,Infinity,1.7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.8 Preview,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K2.8 Preview,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3,input_cache_read,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3,input_cache_write:0h5m0s,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3,input_cache_write:1h0m0s,default,0,Infinity,40,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3,input_miss,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3,output,default,0,Infinity,100,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro,input_cache_write:0h5m0s,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro,input_cache_write:1h0m0s,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro,input_miss,default,0,Infinity,13,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro,output,default,0,Infinity,68,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_read,default,0,Infinity,1.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_write:0h5m0s,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro HighSpeed,input_cache_write:1h0m0s,default,0,Infinity,52,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro HighSpeed,input_miss,default,0,Infinity,26,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi K3.1 Pro HighSpeed,output,default,0,Infinity,136,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi-K2.6,input_cache_read,default,0,Infinity,1.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi-K2.6,input_miss,default,0,Infinity,6.5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Kimi-K2.6,output,default,0,Infinity,27,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Flash,input_cache_read,default,0,Infinity,0.02,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Flash,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Flash,output,default,0,Infinity,2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Pro,input_cache_read,default,0,Infinity,0.025,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Pro,input_miss,default,0,Infinity,3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiMo-V2.6-Pro,output,default,0,Infinity,6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,input_cache_read,default,0,512000,0.42,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,input_cache_read,default,512000,Infinity,0.84,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,input_miss,default,0,512000,2.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,input_miss,default,512000,Infinity,4.2,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,output,default,0,512000,8.4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3,output,default,512000,Infinity,16.8,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3.1-Flash,input_cache_read,default,0,Infinity,0.1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3.1-Flash,input_miss,default,0,Infinity,1,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M3.1-Flash,output,default,0,Infinity,4,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4,input_cache_read,default,0,Infinity,0.3,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4,input_miss,default,0,Infinity,5,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4-Highspeed,input_cache_read,default,0,Infinity,0.6,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4-Highspeed,input_miss,default,0,Infinity,10,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,MiniMax-M4-Highspeed,output,default,0,Infinity,40,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5,input_cache_read,default,0,Infinity,0.7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5,input_miss,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5 Preview,input_cache_read,default,0,Infinity,0.35,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5 Preview,input_miss,default,0,Infinity,7,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00
+2026-12-18,tencentyun,Step 5 Preview,output,default,0,Infinity,20,CNY,Mtokens,https://cloud.tencent.com/document/product/1823/130055,2026-12-18T23:09:55.860286+08:00

@@ -86,6 +86,7 @@ class QianwenAIPlatformPricingSpider(BasePricingSpider):
                         price=temp
                         original_amount=self.parse_price(price)
                     item=ModelPriceItem(
+                        snapshot_date=getattr(self.crawler,'snapshot_date'),
                         provider_slug='qianwenaiplatform',
                         model_slug=model_slug,
                         price_type=price_type,

@@ -53,6 +53,7 @@ class DeepseekPricingSpider(BasePricingSpider):
             for price,model_slug in zip(tr[-2:],models):
                 original_amount=self.parse_price(price)
                 item=ModelPriceItem(
+                    snapshot_date=getattr(self.crawler,'snapshot_date'),
                     provider_slug='deepseek',
                     model_slug=model_slug,
                     price_type=price_type,
@@ -69,5 +70,3 @@ class DeepseekPricingSpider(BasePricingSpider):
                     fetched_at=fetched_at,
                 )
                 yield item
-
-            

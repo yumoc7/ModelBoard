@@ -7,6 +7,8 @@ class InputCacheWrite(BaseModel):
     ttl:timedelta|None=None
 class ModelPriceItem(BaseModel):
     model_config=ConfigDict(extra="forbid")
+    #快照日期
+    snapshot_date:str
     #供应商和模型
     provider_slug:str
     model_slug:str
@@ -23,6 +25,6 @@ class ModelPriceItem(BaseModel):
     original_amount:Annotated[Decimal,Field(ge=0)]
     original_currency:str
     original_unit:str
-    #来源及日期
+    #数据来源及日期
     source_url:str
     fetched_at:datetime

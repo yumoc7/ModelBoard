@@ -13,26 +13,31 @@ NAME_MAP={'tencentyun':'腾讯云Tokenhub','qianwenaiplatform':'千问AI平台',
 ZORDER={'tencentyun':1,'qianwenaiplatform':2,'kimi':3,'deepseek':4}
 COLORS = {'deepseek': '#1f77b4','kimi': '#ff7f0e','qianwenaiplatform': '#2ca02c','tencentyun': '#d62728'}
 
-def load_wide():
+def _load_wide(snapshot_date=None):
     con = sqlite3.connect("data/price.db")
+    if not snapshot_date:
+        snapshot_date=con.execute('select max(snapshot_date) from price_snapshot').fetchone()[0]
     df = pd.read_sql(
         sql='''
             select provider_slug, model_slug, price_type,cast(amount as real) as amount
-            from price
-            where condition='default' and tier_min='0' and price_type in ('input_miss','output','input_cache_read')
+            from price_snapshot
+            where snapshot_date=? and condition='default' and tier_min='0' and price_type in ('input_miss','output','input_cache_read')
         ''',
         con=con,
+        params=(snapshot_date,),
     )
     wide=df.pivot_table(
         index=['provider_slug','model_slug'],
         columns='price_type',
         values='amount',
     ).reset_index()
+    wide.attrs['snapshot_date']=snapshot_date
     con.close()
     return wide
 
-def make_scatter_chart():
-    wide=load_wide()
+def make_scatter_chart(snapshot_date=None):
+    wide=_load_wide(snapshot_date)
+    snapshot_date=wide.attrs['snapshot_date']
     fig,ax=plt.subplots(figsize=(10,7))
     for name,sub in wide.groupby('provider_slug'):
         jx=1+np.random.uniform(-0.02,0.02,len(sub))
@@ -48,15 +53,15 @@ def make_scatter_chart():
         axis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:g}'))
         axis.set_minor_locator(NullLocator())
         axis.set_minor_formatter(NullFormatter())
-    ax.set_title('国内主流大模型平台 API 价格分布', fontsize=14)
+    ax.set_title(f'{snapshot_date} 国内主流大模型平台 API 价格分布', fontsize=14)
     ax.set_xlabel('输入价（元 / 百万 tokens，未命中缓存）')
     ax.set_ylabel('输出价（元 / 百万 tokens）')
-    date=datetime.now().strftime('%Y-%m-%d')
-    fig.text(1.02, 0, f'数据来源：各厂商官方定价页 · {date}\n输入价 {wide["input_miss"].min():g}–{wide["input_miss"].max():g} 元\n输出价 {wide["output"].min():g}–{wide["output"].max():g} 元',transform=ax.transAxes,va='bottom',ha='left', fontsize=9, alpha=0.6)
+    fig.text(1.02, 0, f'数据来源：各厂商官方定价页 · {snapshot_date}\n输入价 {wide["input_miss"].min():g}–{wide["input_miss"].max():g} 元\n输出价 {wide["output"].min():g}–{wide["output"].max():g} 元',transform=ax.transAxes,va='bottom',ha='left', fontsize=9, alpha=0.6)
     fig.savefig('figures/input_output_scatter.png',dpi=150,bbox_inches='tight')
     plt.close(fig)
 
-def _make_barh_chart(df,column,*,xlabel,title_infix,file_prefix,xformatter=None,order='asc',n=None):
+def _make_barh_chart(df:pd.DataFrame,column,*,xlabel,title_infix,file_prefix,xformatter=None,order='asc',n=None):
+    snapshot_date=df.attrs['snapshot_date']
     long=len(df)
     n=long if n is None or n>=long else n
     top=df.nsmallest(n=n,columns=column,keep='all').reset_index(drop=True) if order=='asc' else df.nlargest(n=n,columns=column,keep='all').reset_index(drop=True)
@@ -73,18 +78,16 @@ def _make_barh_chart(df,column,*,xlabel,title_infix,file_prefix,xformatter=None,
     present=list(top['provider_slug'].unique())
     handles=[Patch(color=COLORS[p],label=NAME_MAP[p]) for p in present]
     ax.legend(handles=handles,loc='upper left',bbox_to_anchor=(1.02,1))
-
-    date=datetime.now().strftime('%Y-%m-%d')
     order_zh='升序' if order=='asc' else '降序'
-    fig.text(1.02, 0, f'数据来源：各厂商官方定价页 · {date}\n按{title_infix}{order_zh}排列（含并列）',transform=ax.transAxes,va='bottom',ha='left', fontsize=9, alpha=0.6)
+    fig.text(1.02, 0, f'数据来源：各厂商官方定价页 · {snapshot_date}\n按{title_infix}{order_zh}排列（含并列）',transform=ax.transAxes,va='bottom',ha='left', fontsize=9, alpha=0.6)
     title_suffix=(' TOP '+str(n) if n!=long else '')
     file_suffix='_top'+str(n) if n!=long else ''
-    ax.set_title(f'国内主流大模型平台 API {title_infix}{order_zh}{title_suffix}')
+    ax.set_title(f'{snapshot_date} 国内主流大模型平台 API {title_infix}{order_zh}{title_suffix}')
     fig.savefig(f'figures/{file_prefix}_barh_chart_{order}{file_suffix}',dpi=150,bbox_inches='tight')
     plt.close(fig)
 
-def make_input_barh_chart(n:int|None=None,order:Literal['asc','desc']='asc'):
-    df=load_wide()
+def make_input_barh_chart(snapshot_date=None,n:int|None=None,order:Literal['asc','desc']='asc'):
+    df=_load_wide(snapshot_date)
     _make_barh_chart(
         df,'input_miss',
         xlabel='输入价（元 / 百万 tokens，未命中缓存）',
@@ -94,8 +97,8 @@ def make_input_barh_chart(n:int|None=None,order:Literal['asc','desc']='asc'):
         n=n,
     )
 
-def make_output_barh_chart(n:int|None=None,order:Literal['asc','desc']='asc'):
-    df=load_wide()
+def make_output_barh_chart(snapshot_date=None,n:int|None=None,order:Literal['asc','desc']='asc'):
+    df=_load_wide(snapshot_date)
     _make_barh_chart(
         df,'output',
         xlabel='输出价（元 / 百万 tokens）',
@@ -105,8 +108,8 @@ def make_output_barh_chart(n:int|None=None,order:Literal['asc','desc']='asc'):
         n=n,
     )
 
-def make_cache_ratio_barh_chart(n:int|None=None,order:Literal['asc','desc']='asc'):
-    df=load_wide()
+def make_cache_ratio_barh_chart(snapshot_date=None,n:int|None=None,order:Literal['asc','desc']='asc'):
+    df=_load_wide(snapshot_date)
     if 'input_cache_read' not in df.columns:
         raise ValueError('input_cache_read not in dataframe')
     df=df.dropna(subset=['input_cache_read'])

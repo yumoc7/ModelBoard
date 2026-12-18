@@ -14,5 +14,3 @@ class BasePricingSpider(Spider):
             decimal=temp.group(0)
             decimal=re.sub(pattern=r',',repl=r'',string=decimal)
         return Decimal(decimal)
-
-    
